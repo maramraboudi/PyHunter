@@ -2,8 +2,6 @@
 
 PyHunter is a local-first threat-hunting and investigation toolkit for authorized PCAP/PCAPNG captures, Linux authentication logs, and Windows Security EVTX files. A shared Python pipeline powers the Flask dashboard and command-line interface (CLI), producing evidence-linked findings for analyst review.
 
-> **Use only synthetic data or evidence you are explicitly authorized to analyze.** PyHunter is an academic and lab investigation aid. Alerts and heuristic scores are leads for review; they do not confirm compromise, attribute an actor, or perform containment.
-
 ## Cybersecurity dimensions
 
 | Dimension | What PyHunter demonstrates |
